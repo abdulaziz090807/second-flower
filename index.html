@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SecondFlower | Give flowers a second life</title>
+  <link rel="stylesheet" href="css/main.css">
+  <link rel="stylesheet" href="css/components.css">
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+
+  <nav>
+    <div class="container">
+      <a href="index.html" class="logo">
+        <i data-lucide="flower-2"></i> SecondFlower
+      </a>
+      <div class="nav-links">
+        <a href="marketplace.html">Marketplace</a>
+        <a href="about.html">About</a>
+        <a href="add-listing.html" class="btn btn-primary">Sell Flowers</a>
+      </div>
+      <button class="mobile-menu-btn" style="display: none;">
+        <i data-lucide="menu"></i>
+      </button>
+    </div>
+  </nav>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero" style="padding: 120px 0; background: linear-gradient(rgba(253, 252, 248, 0.8), rgba(253, 252, 248, 0.8)), url('https://images.unsplash.com/photo-1526047932273-341f2a7631f9?auto=format&fit=crop&q=80&w=2000'); background-size: cover; background-position: center;">
+      <div class="container fade-in">
+        <div style="max-width: 700px; margin: 0 auto; text-align: center;">
+          <h1 style="font-size: 4rem; font-weight: 800; line-height: 1.1; margin-bottom: 24px; color: var(--text-main);">Give flowers a <span style="color: var(--primary);">second life.</span></h1>
+          <p style="font-size: 1.25rem; color: var(--text-muted); margin-bottom: 40px;">The modern marketplace to sell or buy beautiful flowers easily. Reduce waste, save money, and share the joy.</p>
+          
+          <div class="hero-search" style="background: rgba(255, 255, 255, 0.7); backdrop-filter: blur(20px); padding: 10px; border-radius: var(--radius-lg); box-shadow: var(--shadow-lg); display: flex; gap: 10px; border: 1px solid rgba(255,255,255,0.3);">
+            <div style="flex-grow: 1; display: flex; align-items: center; padding-left: 20px; gap: 10px;">
+              <i data-lucide="search" style="color: var(--text-muted);"></i>
+              <input type="text" placeholder="Search for bouquets, plants..." style="width: 100%; border: none; background: transparent; padding: 12px 0; font-size: 1rem; outline: none;">
+            </div>
+            <a href="marketplace.html" class="btn btn-primary" style="padding: 15px 40px;">Find Flowers</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Section -->
+    <section style="padding: 100px 0;">
+      <div class="container">
+        <div style="display: flex; justify-content: space-between; align-items: flex-end; margin-bottom: 40px;">
+          <div>
+            <h2 style="font-size: 2.5rem; margin-bottom: 8px;">Featured Blooms</h2>
+            <p style="color: var(--text-muted);">Hand-picked listings near you</p>
+          </div>
+          <a href="marketplace.html" style="color: var(--primary); font-weight: 600; display: flex; align-items: center; gap: 4px;">
+            View Marketplace <i data-lucide="arrow-right" style="width: 18px;"></i>
+          </a>
+        </div>
+
+        <div id="featured-grid" class="products-grid">
+          <!-- Populated by JS -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Benefits Section -->
+    <section style="padding: 100px 0; background-color: var(--primary-light);">
+      <div class="container">
+        <div style="text-align: center; max-width: 600px; margin: 0 auto 60px;">
+          <h2 style="font-size: 2.5rem; margin-bottom: 16px;">Why SecondFlower?</h2>
+          <p style="color: var(--text-muted);">We're on a mission to make the floral industry more sustainable and accessible for everyone.</p>
+        </div>
+
+        <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 40px;">
+          <div style="background: var(--white); padding: 40px; border-radius: var(--radius-lg); text-align: center;">
+            <div style="width: 64px; height: 64px; background: var(--primary-light); color: var(--primary); border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto 24px;">
+              <i data-lucide="leaf"></i>
+            </div>
+            <h3 style="margin-bottom: 12px;">Eco-Friendly</h3>
+            <p style="color: var(--text-muted);">Every bouquet resold is one less floral waste in the landfill. Give nature a second chance.</p>
+          </div>
+          <div style="background: var(--white); padding: 40px; border-radius: var(--radius-lg); text-align: center;">
+            <div style="width: 64px; height: 64px; background: var(--primary-light); color: var(--primary); border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto 24px;">
+              <i data-lucide="piggy-bank"></i>
+            </div>
+            <h3 style="margin-bottom: 12px;">Save Money</h3>
+            <p style="color: var(--text-muted);">Get premium flowers at a fraction of the florist price. High quality, lower cost.</p>
+          </div>
+          <div style="background: var(--white); padding: 40px; border-radius: var(--radius-lg); text-align: center;">
+            <div style="width: 64px; height: 64px; background: var(--primary-light); color: var(--primary); border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto 24px;">
+              <i data-lucide="clock"></i>
+            </div>
+            <h3 style="margin-bottom: 12px;">Quick Sell</h3>
+            <p style="color: var(--text-muted);">List your flowers in under 60 seconds. Our community is always looking for fresh blooms.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#" class="logo">
+            <i data-lucide="flower-2"></i> SecondFlower
+          </a>
+          <p>The marketplace for flowers with a second life. Join our community and help us reduce floral waste.</p>
+        </div>
+        <div class="footer-links">
+          <h4>Marketplace</h4>
+          <ul>
+            <li><a href="marketplace.html">All Flowers</a></li>
+            <li><a href="marketplace.html?cat=Bouquets">Bouquets</a></li>
+            <li><a href="marketplace.html?cat=Plants">Plants</a></li>
+            <li><a href="marketplace.html?cat=Dried">Dried</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <h4>Company</h4>
+          <ul>
+            <li><a href="about.html">Our Story</a></li>
+            <li><a href="about.html">Sustainability</a></li>
+            <li><a href="#">Press</a></li>
+            <li><a href="#">Careers</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <h4>Legal</h4>
+          <ul>
+            <li><a href="#">Privacy Policy</a></li>
+            <li><a href="#">Terms of Service</a></li>
+            <li><a href="#">Cookie Policy</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 SecondFlower Startup. All rights reserved. Handcrafted for the future of blooms.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/app.js" type="module"></script>
+  <script>
+    lucide.createIcons();
+  </script>
+</body>
+</html>

@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Marketplace | SecondFlower</title>
+  <link rel="stylesheet" href="css/main.css">
+  <link rel="stylesheet" href="css/components.css">
+  <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+
+  <nav>
+    <div class="container">
+      <a href="index.html" class="logo">
+        <i data-lucide="flower-2"></i> SecondFlower
+      </a>
+      <div class="nav-links">
+        <a href="marketplace.html" class="active" style="color: var(--primary);">Marketplace</a>
+        <a href="about.html">About</a>
+        <a href="add-listing.html" class="btn btn-primary">Sell Flowers</a>
+      </div>
+    </div>
+  </nav>
+
+  <main style="padding-top: 60px;">
+    <div class="container">
+      <div style="margin-bottom: 40px;">
+        <h1 style="font-size: 2.5rem; margin-bottom: 12px;">Marketplace</h1>
+        <p style="color: var(--text-muted);">Discover unique blooms from our local community.</p>
+      </div>
+
+      <div class="filter-section" style="margin-bottom: 40px;">
+        <div class="filter-bar" id="category-filters">
+          <button class="filter-chip active" data-category="All">All Flowers</button>
+          <button class="filter-chip" data-category="Bouquet">Bouquets</button>
+          <button class="filter-chip" data-category="Plants">Plants</button>
+          <button class="filter-chip" data-category="Dried">Dried</button>
+          <button class="filter-chip" data-category="Event">Event Leftovers</button>
+        </div>
+        
+        <div style="display: flex; gap: 16px; align-items: center; margin-top: 20px;">
+          <div style="position: relative; flex-grow: 1;">
+            <i data-lucide="search" style="position: absolute; left: 16px; top: 50%; transform: translateY(-50%); color: var(--text-muted); width: 18px;"></i>
+            <input type="text" id="search-input" placeholder="Search by name, location..." style="width: 100%; padding: 14px 14px 14px 48px; border-radius: var(--radius-md); border: 1px solid rgba(0,0,0,0.1); font-size: 1rem;">
+          </div>
+          <select id="price-sort" style="padding: 14px; border-radius: var(--radius-md); border: 1px solid rgba(0,0,0,0.1); background: var(--white);">
+            <option value="newest">Newest First</option>
+            <option value="price-low">Price: Low to High</option>
+            <option value="price-high">Price: High to Low</option>
+          </select>
+        </div>
+      </div>
+
+      <div id="marketplace-grid" class="products-grid">
+        <!-- Products will be injected here -->
+      </div>
+
+      <div id="no-results" style="display: none; text-align: center; padding: 100px 0;">
+        <i data-lucide="search-x" style="width: 64px; height: 64px; color: var(--text-muted); margin-bottom: 24px;"></i>
+        <h2>No flowers found</h2>
+        <p style="color: var(--text-muted);">Try adjusting your search or filters.</p>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#" class="logo">
+            <i data-lucide="flower-2"></i> SecondFlower
+          </a>
+          <p>The marketplace for flowers with a second life. Join our community and help us reduce floral waste.</p>
+        </div>
+        <div class="footer-links">
+          <h4>Marketplace</h4>
+          <ul>
+            <li><a href="marketplace.html">All Flowers</a></li>
+            <li><a href="#">Bouquets</a></li>
+            <li><a href="#">Plants</a></li>
+            <li><a href="#">Dried</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <h4>Company</h4>
+          <ul>
+            <li><a href="about.html">Our Story</a></li>
+            <li><a href="#">Sustainability</a></li>
+            <li><a href="#">Press</a></li>
+            <li><a href="#">Careers</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <h4>Legal</h4>
+          <ul>
+            <li><a href="#">Privacy Policy</a></li>
+            <li><a href="#">Terms of Service</a></li>
+            <li><a href="#">Cookie Policy</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 SecondFlower Startup. All rights reserved. Handcrafted for the future of blooms.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/marketplace.js" type="module"></script>
+  <script>
+    lucide.createIcons();
+  </script>
+</body>
+</html>
